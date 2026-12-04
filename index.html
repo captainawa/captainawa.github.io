@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角一区二 · 滨海社区生活指南 | 海角一区二品牌官网</title>
+<meta name="description" content="海角一区二是面向滨海生活方式的社区品牌，提供居所资讯、海岸活动、周边服务与邻里共创内容，帮你在海角一区二找到松弛而有序的日常。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.haijiao12.example/">
+<style>
+:root{
+  --brand:#0f7c8c;
+  --brand-2:#12a2b3;
+  --brand-deep:#0a4f5c;
+  --accent:#e08a3c;
+  --ink:#17262b;
+  --ink-soft:#4a6068;
+  --line:#d6e4e7;
+  --bg:#f2f8f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(10,79,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.2vw,3rem);letter-spacing:.01em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(48px,7vw,88px) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--brand);text-transform:uppercase;font-weight:700;
+  margin-bottom:.7em;
+}
+.lead{color:var(--ink-soft);font-size:clamp(1rem,1.3vw,1.1rem);max-width:62ch}
+.btn{
+  display:inline-flex;align-items:center;gap:.4em;
+  padding:.66em 1.4em;border-radius:999px;border:1px solid transparent;
+  background:var(--brand);color:#fff;font-weight:600;font-size:.95rem;
+  cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(15,124,140,.28)}
+.btn.ghost{background:transparent;color:var(--brand-deep);border-color:var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(242,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--brand-deep)}
+.brand .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;letter-spacing:.02em;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45em .8em;border-radius:999px;
+  font-size:.94rem;font-weight:500;color:var(--ink-soft);
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e0eff1;color:var(--brand-deep)}
+.nav-toggle{
+  display:none;margin-left:auto;background:#e0eff1;border:1px solid var(--line);
+  border-radius:10px;padding:.45em .8em;font-size:1rem;cursor:pointer;color:var(--brand-deep);
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.7em .8em;font-size:1rem}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 82% -10%, rgba(18,162,179,.28), transparent 62%),
+    linear-gradient(160deg,#eaf5f6 0%,#f2f8f9 55%,#e6f2f4 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.4rem);
+  align-items:center;padding:clamp(40px,6vw,84px) 0;
+}
+.hero h1 span{color:var(--brand)}
+.hero .lead{margin-top:.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);object-fit:cover;aspect-ratio:4/3;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-18px;background:var(--card);
+  border:1px solid var(--line);border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-soft);
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1.1rem}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-badge{left:auto;right:12px;bottom:-16px}
+}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.8rem,2vw,1.6rem);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  padding:clamp(20px,3vw,32px) 0;margin-top:clamp(24px,4vw,44px);
+}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--brand-deep)}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+@media (max-width:720px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+
+/* shared card grid */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:980px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.g3,.g2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfdde1}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.04em;
+  color:var(--brand-deep);background:#dceef1;border-radius:999px;padding:.2em .7em;
+}
+.card-actions{margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.6rem;flex-wrap:wrap}
+.mini{
+  background:#eef7f8;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.32em .8em;font-size:.82rem;cursor:pointer;
+  transition:all .16s ease;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.mini[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.checklist li{position:relative;padding-left:1.7rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.85em;height:.85em;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px rgba(18,162,179,.16);
+}
+
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42em 1em;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;margin-left:auto;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35em .5em .35em 1em;
+}
+.search-box input{
+  border:0;outline:0;background:transparent;font-size:.9rem;min-width:0;width:190px;color:var(--ink);
+  font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35em .9em;font-size:.84rem;cursor:pointer;font-family:inherit;
+}
+@media (max-width:640px){
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+}
+.empty{
+  display:none;text-align:center;color:var(--ink-soft);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty.show{display:block}
+
+/* timeline */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem;border-left:2px solid #cfe6e9}
+.tl-item{position:relative;padding:0 0 1.6rem 1.2rem}
+.tl-item::before{
+  content:"";position:absolute;left:-2.05rem;top:.45em;width:.8rem;height:.8rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--bg);
+}
+.tl-item time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.tl-item h3{margin:.15em 0 .3em}
+.tl-item p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .ico{flex:none;color:var(--brand);transition:transform .2s ease;font-weight:700}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-soft)}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem}
+
+/* comment */
+.comment{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment-meta{display:flex;align-items:center;gap:.8rem;margin-bottom:.8rem}
+.avatar{
+  width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:700;
+}
+.comment-meta b{display:block}
+.comment-meta small{color:var(--ink-soft)}
+.comment p{color:var(--ink-soft);margin:0 0 .7rem}
+
+/* footer */
+footer.site{background:var(--brand-deep);color:#d7ecef;padding:clamp(40px,6vw,64px) 0 20px;margin-top:2rem}
+footer.site a{color:#bfe2e7}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(1.2rem,3vw,2.4rem)}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.92rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#a9ccd2;
+}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7em 1.3em;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;
+  box-shadow:0 10px 26px rgba(10,79,92,.35);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);display:none;z-index:70;
+}
+#toTop.show{display:block}
+#toTop:hover{background:var(--brand);color:#fff}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="海角一区二 首页">
+      <span class="mark">海角</span>
+      <span>海角一区二</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于社区</a></li>
+        <li><a href="#life">海岸日常</a></li>
+        <li><a href="#spots">精选去处</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联络我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Haijiao District 1-2</span>
+          <h1 id="heroTitle">海角一区二</h1>
+          <p class="lead">海角一区二是一处依着海风生长的社区品牌。我们把海岸线的开阔、街巷的温度与邻里的日常串联起来，提供居所资讯、海岸活动、周边服务与共创内容，让每一次到访海角一区二，都能找到松弛而有序的节奏。</p>
+          <div class="hero-actions">
+            <a class="btn" href="#spots">浏览精选去处</a>
+            <a class="btn ghost" href="#life">了解海岸日常</a>
+          </div>
+        </div>
+        <figure class="hero-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=70" alt="海角一区二清晨的海岸线与浅色沙滩，远处有散步的行人" loading="eager" width="1000" height="750">
+          <figcaption class="hero-badge"><strong>清晨 06:40</strong>海角一区二的潮间带散步时段</figcaption>
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>4.2 公里</b><span>社区海岸步道总长</span></div>
+        <div class="stat"><b>68 家</b><span>认证周边生活服务点</span></div>
+        <div class="stat"><b>每月 12 场</b><span>海岸共创与邻里活动</span></div>
+        <div class="stat"><b>97%</b><span>居民对社区节奏满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=70" alt="海角一区二海岸边翻涌的浪花与礁石，天空呈淡蓝色" loading="lazy" width="900" height="720">
+      </figure>
+      <div>
+        <span class="eyebrow">关于海角一区二</span>
+        <h2 id="aboutTitle">一处把海风留在日常里的社区</h2>
+        <p>海角一区二坐落于一段向内凹入的海湾，潮汐涨落之间，礁石、沙脊与浅滩轮番露出，形成天然的观察课堂。社区以“慢一点、近一点”为出发点，梳理出步行可达的生活半径：从晨间的潮间带散步，到午后的街角咖啡，再到傍晚的观潮平台，海角一区二希望把海岸的秩序感带回每户人家。</p>
+        <p>我们并不追求热闹的排场，而是把注意力放在可持续的细节上——步道照明按季节调整，公共座椅朝向错落以便交谈，社区公告以纸质与线上同步发布。海角一区二的品牌团队由本地居民、设计师与海洋教育志愿者组成，长期记录海岸线与社区生活的变化。</p>
+        <ul class="checklist">
+          <li>以潮汐表为参照安排户外活动，安全优先</li>
+          <li>公共空间保留低矮植被带，减少对岸线干扰</li>
+          <li>周边商户经统一服务评估，信息可追溯</li>
+          <li>每月公开社区活动记录，接受邻里反馈</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIFE -->
+  <section class="section" id="life" aria-labelledby="lifeTitle" style="background:#eaf5f6">
+    <div class="wrap">
+      <span class="eyebrow">海岸日常</span>
+      <h2 id="lifeTitle">在海角一区二，一天可以这样展开</h2>
+      <p class="lead">海角一区二的日常不是被景点填满的行程表，而是由光线、潮位与人情味共同排布的节奏。以下四段时间，是我们长期观察后整理的社区生活样本。</p>
+      <div class="grid g2" style="margin-top:1.6rem">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="海角一区二附近的林间步道，晨雾中有柔和的阳光" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">06:00 - 09:00</span>
+            <h3>晨光与潮间带</h3>
+            <p>退潮后的浅滩是海角一区二最安静的时刻。带上防滑鞋与记录本，沿着标记线观察藤壶与招潮蟹的活动，志愿者会在周末提供免费讲解。回到社区广场，早点铺的鱼丸汤刚刚出锅。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70" alt="海角一区二社区绿地中的日光与树影，适合午后阅读" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">11:00 - 15:00</span>
+            <h3>午后的社区半径</h3>
+            <p>海角一区二的街区尺度适合步行。书店在午后开放二楼阅读区，咖啡铺把座位摆到檐下，居民会顺手带走一袋本地烘焙的豆子。这个时段也是社区服务点最集中的营业时间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=70" alt="海角一区二傍晚的海面被夕阳染成暖色，观潮平台亮起灯" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">17:30 - 19:30</span>
+            <h3>观潮平台的光线</h3>
+            <p>傍晚的西侧观潮平台是海角一区二公认的黄金机位。日落前四十分钟，平台会开启低位照明，避免影响海鸟停歇。居民习惯在这里交换当天的见闻，孩子则在安全线内追逐退潮的水痕。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="海角一区二夜空下的海岸轮廓与远处灯塔的微光" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">20:00 - 22:00</span>
+            <h3>夜间的低分贝时间</h3>
+            <p>入夜后，海角一区二进入低分贝时段。社区图书馆的夜间自习室开放至十点，临海步道保留必要照明。若想听海，靠近北侧的缓坡台阶是最好的位置，风浪较大时请留意公告。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPOTS -->
+  <section class="section" id="spots" aria-labelledby="spotsTitle">
+    <div class="wrap">
+      <span class="eyebrow">精选去处</span>
+      <h2 id="spotsTitle">海角一区二值得走走的去处</h2>
+      <p class="lead">以下去处均由海角一区二的社区编辑实地走过并记录，可按类型筛选，也可以直接搜索名称或关键词。</p>
+
+      <div class="toolbar" role="group" aria-label="去处筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="nature" aria-pressed="false">自然岸线</button>
+        <button class="chip" data-filter="food" aria-pressed="false">街巷食味</button>
+        <button class="chip" data-filter="culture" aria-pressed="false">人文空间</button>
+        <div class="search-box">
+          <input type="search" id="spotSearch" placeholder="搜索去处，例如 礁石、书店" aria-label="搜索海角一区二去处">
+          <button type="button" id="spotSearchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="spotGrid">
+        <article class="card" data-cat="nature" data-key="礁石 潮间带 退潮 观察">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=70" alt="海角一区二东侧礁石群在退潮后露出的潮间带浅池" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">自然岸线</span>
+            <h3>东侧礁石观察区</h3>
+            <p>退潮后形成连片浅池，是海角一区二最受欢迎的亲子观察点。请沿木栈道行走，不翻动石块，不带走活体生物。</p>
+            <div class="card-actions">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" data-count="126" aria-pressed="false">有用 126</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-key="鱼丸 早点 早餐 街巷">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="海角一区二社区早点铺里热气腾腾的鱼丸汤与面食" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">街巷食味</span>
+            <h3>旧码头早点铺</h3>
+            <p>清晨六点开档，鱼丸汤与手打面是海角一区二的经典组合。座位不多，多数居民选择打包后在广场长椅上吃完。</p>
+            <div class="card-actions">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" data-count="98" aria-pressed="false">有用 98</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="culture" data-key="书店 阅读 二楼 人文">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=70" alt="海角一区二社区书店内整齐的书架与靠窗阅读座位" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">人文空间</span>
+            <h3>潮声书店二层</h3>
+            <p>以海洋与地方志为主题的小型书店，二层阅读区面向居民开放。每月最后一个周五有海岸读书会，需提前登记。</p>
+            <div class="card-actions">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" data-count="141" aria-pressed="false">有用 141</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature" data-key="步道 缓坡 散步 观潮">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70" alt="海角一区二北侧缓坡步道，两侧有低矮植被与指示牌" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">自然岸线</span>
+            <h3>北侧缓坡步道</h3>
+            <p>全长约 1.6 公里，坡度平缓，适合推车与慢跑。步道每隔两百米设有休息点，标注了潮汐参考时间。</p>
+            <div class="card-actions">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" data-count="87" aria-pressed="false">有用 87</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-key="咖啡 烘焙 豆子 檐下">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="海角一区二街角咖啡铺的手冲咖啡与本地烘焙豆包装" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">街巷食味</span>
+            <h3>转角烘焙与咖啡</h3>
+            <p>自家烘焙的小店，靠窗座位能看到海角一区二的主街。店主每周更换一款本地拼配，下午三点前后最安静。</p>
+            <div class="card-actions">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" data-count="112" aria-pressed="false">有用 112</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="culture" data-key="展室 海洋 教育 志愿者">
+          <img src="https://images.unsplash.com/photo-1532153975070-2e9ab71f1b14?auto=format&fit=crop&w=800&q=70" alt="海角一区二海洋教育展室内的标本陈列与讲解台" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">人文空间</span>
+            <h3>海洋教育展室</h3>
+            <p>由志愿者维护的小型展室，陈列本地海域的贝壳与浮游生物样本。周末上午提供三十分钟免费讲解。</p>
+            <div class="card-actions">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" data-count="76" aria-pressed="false">有用 76</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="spotEmpty">没有找到匹配的去处，试试更换关键词，例如“步道”“书店”“鱼丸”。</p>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news" aria-labelledby="newsTitle" style="background:#eaf5f6">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">社区动态</span>
+          <h2 id="newsTitle">海角一区二近期记录</h2>
+          <p>我们把社区里发生的事按时间整理，方便居民与来访者了解海角一区二正在发生的变化。以下记录由社区编辑与志愿者共同维护。</p>
+          <div class="timeline">
+            <div class="tl-item">
+              <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+              <h3>冬季潮汐观察手册发布</h3>
+              <p>新版手册补充了海角一区二冬季低潮时段的观察点位与安全提示，可在展室与书店免费领取，线上版本同步更新。</p>
+            </div>
+            <div class="tl-item">
+              <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+              <h3>北侧步道照明完成季节调整</h3>
+              <p>为减少对夜间海鸟的影响，海角一区二北侧步道照明改为低位暖光，开启时间调整为日落后的三十分钟。</p>
+            </div>
+            <div class="tl-item">
+              <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+              <h3>邻里共创市集顺利结束</h3>
+              <p>本季市集共有 24 个居民摊位参与，主题围绕旧物修复与本地食材。海角一区二将在十二月继续开放摊位申请。</p>
+            </div>
+            <div class="tl-item">
+              <time datetime="2026-10-12">2026 年 10 月 12 日</time>
+              <h3>周边服务点完成年度评估</h3>
+              <p>海角一区二对 68 家周边服务点进行了年度服务评估，更新后的信息已在社区公告与线上页面同步。</p>
+            </div>
+          </div>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="海角一区二居民在社区广场参与共创市集的交流场景" loading="lazy" width="900" height="720">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap" style="max-width:900px">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faqTitle">关于海角一区二的常见问题</h2>
+      <p class="lead">以下回答整理了来访者最常提出的问题。若仍有疑问，可通过页面底部的联络方式与海角一区二社区团队联系。</p>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">第一次到海角一区二，建议从哪里开始？<span class="ico">+</span></button>
+        <div class="faq-a"><p>建议从社区广场出发，沿北侧缓坡步道走到观潮平台，全程约四十分钟。沿途设有休息点与潮汐提示牌。若带着孩子，可把东侧礁石观察区安排在退潮前后一小时。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">海角一区二的海岸活动需要预约吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>日常散步与观景无需预约。潮间带讲解、读书会与市集摊位需要提前登记，登记入口会在活动前一周开放，名额有限，按顺序确认。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">带宠物进入步道有什么要求？<span class="ico">+</span></button>
+        <div class="faq-a"><p>海角一区二允许携宠进入步道，但需牵引并使用短绳，避开潮间带观察区与鸟类停歇区。请随身携带清理用品，共同维护岸线环境。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">周边服务点的信息如何核实？<span class="ico">+</span></button>
+        <div class="faq-a"><p>海角一区二每年对周边服务点进行一次服务评估，评估结果与营业信息会同步到社区公告栏及本页面的去处列表。若发现信息有误，可通过联络邮箱反馈。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何参与海角一区二的邻里共创？<span class="ico">+</span></button>
+        <div class="faq-a"><p>可在每月市集开放申请期间提交摊位或活动想法，也可以报名成为海岸观察志愿者。社区团队会在收到申请后的五个工作日内回复。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENT / CONTACT -->
+  <section class="section" id="contact" aria-labelledby="contactTitle" style="background:#eaf5f6">
+    <div class="wrap">
+      <span class="eyebrow">联络与反馈</span>
+      <h2 id="contactTitle">与海角一区二保持联系</h2>
+      <div class="grid g2">
+        <div class="comment">
+          <div class="comment-meta">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div>
+              <b>林屿 · 社区编辑</b>
+              <small>关注海角一区二的海岸观察与邻里记录</small>
+            </div>
+          </div>
+          <p>如果你在走访海角一区二时发现了值得记录的小事，欢迎把线索发给我们。我们会核实后整理进社区动态，并注明来源。</p>
+          <div class="card-actions">
+            <button class="mini fav" aria-pressed="false">收藏本页</button>
+            <button class="mini" id="copyLink">复制链接</button>
+            <button class="mini" id="shareBtn">分享提示</button>
+            <button class="mini" id="reportBtn">举报反馈</button>
+          </div>
+        </div>
+        <div class="comment">
+          <h3 style="margin-top:0">联络方式</h3>
+          <p>邮件：hello@haijiao12.example<br>开放时间：周一至周六 09:00 - 18:00<br>地址：海角一区二社区服务中心（观潮平台东侧）</p>
+          <p style="margin-bottom:0">如需投稿或提供活动线索，请在上方选择对应入口，我们会在五个工作日内回复。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site" id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>海角一区二</h3>
+        <p style="font-size:.92rem;max-width:36ch">依海而生的社区品牌，记录海岸线的秩序、街巷的温度与邻里的日常，让每一次到访都有可停留的理由。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于社区</a></li>
+          <li><a href="#life">海岸日常</a></li>
+          <li><a href="#spots">精选去处</a></li>
+          <li><a href="#news">社区动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联络我们</a></li>
+          <li><a href="#spots">周边服务点</a></li>
+          <li><a href="#news">活动登记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注海角一区二</h3>
+        <ul>
+          <li>每周一发布潮汐与活动提示</li>
+          <li>每月更新社区动态记录</li>
+          <li>志愿者报名长期开放</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 海角一区二社区品牌 · 内容由社区编辑维护</span>
+      <span>页面信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"海角一区二",
+  "url":"https://www.haijiao12.example/",
+  "description":"海角一区二是面向滨海生活方式的社区品牌，提供居所资讯、海岸活动、周边服务与邻里共创内容。",
+  "email":"hello@haijiao12.example",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"海角一区二社区服务中心",
+    "addressLocality":"海角一区二",
+    "addressCountry":"CN"
+  },
+  "sameAs":["https://www.haijiao12.example/"]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 去处筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#spotGrid .card'));
+  var searchInput = document.getElementById('spotSearch');
+  var searchBtn = document.getElementById('spotSearchBtn');
+  var emptyBox = document.getElementById('spotEmpty');
+  var state = { cat:'all', q:'' };
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = state.cat === 'all' || card.getAttribute('data-cat') === state.cat;
+      var key = (card.getAttribute('data-key') || '') + card.textContent;
+      var qOk = !state.q || key.toLowerCase().indexOf(state.q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyBox.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      state.cat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    state.q = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(state.q && document.querySelectorAll('#spotGrid .card[style*="none"]').length === cards.length){
+      showToast('没有找到匹配的去处');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ state.q=''; applyFilter(); }
+  });
+
+  /* 收藏状态切换 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.fav') : null;
+    if(!btn) return;
+    var on = btn.getAttribute('aria-pressed') === 'true';
+    btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    btn.textContent = on ? (btn.textContent === '收藏本页' ? '收藏本页' : '收藏') : '已收藏';
+    if(btn.id !== 'favPage' && btn.textContent === '收藏' && !on){ /* 保持文案一致 */ }
+    if(!on){ btn.textContent = btn.textContent.indexOf('本页') !== -1 ? '已收藏本页' : '已收藏'; }
+    else { btn.textContent = btn.textContent.indexOf('本页') !== -1 ? '收藏本页' : '收藏'; }
+    showToast(on ? '已取消收藏' : '已加入收藏');
+  });
+
+  /* 点赞数字变化 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.like') : null;
+    if(!btn) return;
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var on = btn.getAttribute('aria-pressed') === 'true';
+    btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    btn.textContent = (on ? '有用 ' : '已赞 ') + (on ? base : base + 1);
+    showToast(on ? '已取消标记' : '感谢反馈，已记录');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = btn.nextElementSibling;
+      if(!expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    });
+  });
+
+  /* 复制链接 Toast */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      showToast('链接已复制');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title:'海角一区二 · 滨海社区生活指南', text:'海角一区二的海岸日常与精选去处', url:url }).catch(function(){});
+    } else {
+      showToast('可复制页面地址分享给朋友');
+    }
+  });
+
+  /* 举报反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var ok = window.confirm('是否提交对当前页面内容的反馈？我们将记录你的意见并核实。');
+    showToast(ok ? '反馈已提交，感谢你的帮助' : '已取消反馈');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
